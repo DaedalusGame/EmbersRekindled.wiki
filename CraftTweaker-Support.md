@@ -17,6 +17,7 @@ Important thing to note is that there's only 4 inputs on the centrifuge, but JEI
 
 Supports IIngredient.  
 `mods.embers.Melter.add(ILiquidStack <outputfluid>,IIngredient <input>);`  
+`mods.embers.Melter.add(ILiquidStack <outputfluid>, IIngredient <input>, ILiquidStack <bonus>);`  
 `mods.embers.Melter.remove(IItemStack <input>);`  
 `mods.embers.Melter.remove(ILiquidStack <outputfluid>);`  
 
